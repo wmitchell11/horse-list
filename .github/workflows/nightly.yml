@@ -14,9 +14,11 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: python3 build_list.py
+      - run: python3 build_quiet_runs.py
+        continue-on-error: true
       - name: Save the new list
         run: |
           git config user.name "horse-list"
           git config user.email "horse-list@users.noreply.github.com"
-          git add chase_to_hurdles.csv
+          git add chase_to_hurdles.csv quiet_runs.csv
           git diff --cached --quiet || (git commit -m "List for $(date -u +%F)" && git push)

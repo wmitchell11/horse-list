@@ -16,19 +16,19 @@ code = lambda typ: 'F' if typ == 'Flat' else 'J'
 day = lambda s: D.date.fromisoformat(s[:10])
 def load(y):
     try:
-        with urllib.request.urlopen(B.SRC.format(y=y), timeout=300) as r: t = r.read().decode('utf-8', 'replace')
+        t = B.fetch(B.SRC.format(y=y))
     except urllib.error.HTTPError as e:
         if e.code == 404: return []
         raise
     k = t.find('"data":[['); cols = re.findall(r'\{"title":"([^"]*)"\}', t[t.rfind('"columns":', 0, k):k])
     if k < 0 or not set(NEED) <= set(cols): raise SystemExit(f'{y}: the results page has changed layout')
-    rows, _ = json.JSONDecoder().raw_decode(t, k + 7); i = [cols.index(c) for c in NEED]; return [tuple(r[j] for j in i) for r in rows]
+    rows, _ = json.JSONDecoder().raw_decode(t, k + 7); rows = B.were_run(rows, *map(cols.index, ('date', 'course', 'off', 'pos', 'comment'))); i = [cols.index(c) for c in NEED]; return [tuple(r[j] for j in i) for r in rows]
 def cards():
     login = os.environ.get('RACING_API_USERNAME', ''), os.environ.get('RACING_API_PASSWORD', '')
     if not all(login): raise SystemExit('the two RACING_API secrets are missing')
     req = urllib.request.Request(API, headers={'Authorization': 'Basic ' + base64.b64encode(':'.join(login).encode()).decode(), 'User-Agent': 'horse-list', 'Accept': 'application/json'})
     try:
-        with urllib.request.urlopen(req, timeout=60) as r: d = json.load(r)
+        d = json.loads(B.fetch(req, timeout=60))
     except urllib.error.HTTPError as e: raise SystemExit({401: 'the racecard site refused the login', 403: 'the racecard site refused access', 429: 'too many requests'}.get(e.code, f'the racecard site answered {e.code}'))
     return d['racecards']
 def people(s):
@@ -61,7 +61,7 @@ def history(rows, today):
     """Every GB and Irish run before today: horse -> [(date, course, code, won, held-up flag, trainer)], oldest first."""
     H = collections.defaultdict(dict); seen = {}; newest = ''
     for date, off, crs, typ, horse, dam, pos, com, tr in rows:
-        if not pos or date >= today.isoformat(): continue
+        if date >= today.isoformat(): continue
         if crs not in seen: seen[crs] = B.course(crs) if B.course(crs) in B.TRACKS else ''
         if not seen[crs]: continue
         com = (com or '').lower(); H[B.key(horse), dam_key(dam)][date, off] = (date[:10], seen[crs], code(typ), pos == '1', '-' if len(com) <= 5 else '1' if HELD.search(com) else '0', tr); newest = max(newest, date)

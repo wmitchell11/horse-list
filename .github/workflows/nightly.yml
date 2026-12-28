@@ -4,6 +4,12 @@ on:
     - cron: '17 4 * * *'
     - cron: '43 7 * * *'
   workflow_dispatch:
+    inputs:
+      day:
+        description: Racecards to use
+        type: choice
+        options: [today, tomorrow]
+        default: today
 permissions:
   contents: write
 concurrency: horse-list
@@ -14,11 +20,22 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: python3 build_list.py
+        id: chases
+        continue-on-error: true
       - run: python3 build_quiet_runs.py
         continue-on-error: true
-      - name: Save the new list
+      - run: python3 build_cards.py
+        continue-on-error: true
+        env:
+          DAY: ${{ inputs.day }}
+          RACING_API_USERNAME: ${{ secrets.RACING_API_USERNAME }}
+          RACING_API_PASSWORD: ${{ secrets.RACING_API_PASSWORD }}
+      - name: Save the new lists
         run: |
           git config user.name "horse-list"
           git config user.email "horse-list@users.noreply.github.com"
-          git add chase_to_hurdles.csv quiet_runs.csv
-          git diff --cached --quiet || (git commit -m "List for $(date -u +%F)" && git push)
+          git add -A '*.csv' '*.txt'
+          git diff --cached --quiet || (git commit -m "Lists for $(date -u +%F)" && git push)
+      - name: Fail if the chase list failed
+        if: steps.chases.outcome == 'failure'
+        run: exit 1

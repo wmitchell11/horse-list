@@ -49,6 +49,14 @@ def same_yard(a, b):
             if s == t and (i == j or not i or not j or len(s) >= 5): return True
             if min(len(s), len(t)) >= 5 and (s.endswith(t) or t.endswith(s)): return True
     return False
+def up_to_date(text, gap, known):
+    """Does the racecard's 'days since last run' agree with the last run we hold, gap days ago? The site counts runs in today's code only and puts a
+    later run in another code in brackets: '258', '258 (163F)', '(73P)'. Point-to-points (P) are not in our results. None = the card gives nothing to compare."""
+    m = re.match(r'\s*(\d+)?\s*(?:\((\d+)\s*([A-Z]*)\))?', str(text or '')); own = m[1] and int(m[1]); other = m[2] and int(m[2])
+    if own is None and other is None: return None
+    if other is not None and m[3] == 'P': return gap >= other - 1 and (own is None or gap <= own + 1) if known else own is None or own >= gap
+    days = other if other is not None else own
+    return abs(days - gap) <= 1 if known else days >= gap
 def history(rows, today):
     """Every GB and Irish run before today: horse -> [(date, course, code, won, held-up flag, trainer)], oldest first."""
     H = collections.defaultdict(dict); seen = {}; newest = ''
@@ -59,7 +67,7 @@ def history(rows, today):
         com = (com or '').lower(); H[B.key(horse), dam_key(dam)][date, off] = (date[:10], seen[crs], code(typ), pos == '1', '-' if len(com) <= 5 else '1' if HELD.search(com) else '0', tr); newest = max(newest, date)
     return {k: [v[q] for q in sorted(v)] for k, v in H.items()}, newest
 def pick(H, before, C, today):
-    names = collections.defaultdict(list); info = collections.Counter(); yard = []; regs = []
+    names = collections.defaultdict(list); info = collections.Counter(); yard = []; regs = []; ran = set()
     for k in H: names[k[0]].append(k)
     for k in before:
         if k not in H: names[k[0]].append(k)
@@ -81,9 +89,9 @@ def pick(H, before, C, today):
                 alt = names.get(k[0], []); info['no earlier run found'] += not alt
                 if len(alt) != 1 or k[1]: info['same name, different dam'] += bool(alt); continue
                 k = alt[0]
-            v = H.get(k, []); m = re.match(r'\d+', str(r.get('last_run') or '')); info['known horses'] += 1
+            v = H.get(k, []); info['known horses'] += 1
             info['last run before ' + str(FIRST)] += not v; gap = (today - day(v[-1][0])).days if v else (today - D.date(FIRST, 1, 1)).days
-            if m and (abs(int(m[0]) - gap) > 1 if v else int(m[0]) < gap): info['skipped: has run since our results'] += 1; continue
+            if up_to_date(r.get('last_run'), gap, v) is False: info['skipped: has run since our results'] += 1; ran.add(r['horse']); continue
             if v and gap <= 100 and r.get('trainer') and v[-1][5]:
                 info['checked for a new yard'] += 1
                 if not same_yard(v[-1][5], r['trainer']): cand.append((r['horse'], v[-1][5], r['trainer']))
@@ -96,27 +104,39 @@ def pick(H, before, C, today):
         p = ykey(a), ykey(b); n = moves[p] + today_moves[p]
         if n >= 5 and n >= .5 * max(len(horses[p[0]]), 1): info['skipped: whole yard changed hands'] += 1
         else: yard.append(h)
-    return yard, regs, info
+    return yard, regs, info, ran
 def read_before():
     out = {}
     for h, dam, wins, flags in csv.reader(open(os.path.join(HERE, 'cards_before.csv'), encoding='utf-8')):
         out[h, dam] = ({(c, d): int(n) for c, d, n in (w.split(':') for w in wins.split(';') if w)}, flags)
     return out
+def names(): return dict(csv.reader(open(os.path.join(HERE, 'betfair_names.csv'), encoding='utf-8'))), lambda h: re.sub(r'\s+', ' ', re.sub(r'[^A-Za-z0-9 ]', '', B.strip(h))).strip()
 def write(name, provider, bet, horses):
-    betfair = dict(csv.reader(open(os.path.join(HERE, 'betfair_names.csv'), encoding='utf-8'))); clean = lambda h: re.sub(r'\s+', ' ', re.sub(r'[^A-Za-z0-9 ]', '', B.strip(h))).strip()
+    betfair, clean = names()
     new = sorted({betfair.get(B.key(h)) or clean(h) for h in horses}); out = os.path.join(OUTDIR, name)
     with open(out + '.tmp', 'w', encoding='utf-8', newline='') as f: f.write('Provider,SelectionName,MarketType,BetType\r\n' + ''.join(f'{provider},{h},WIN,{bet}\r\n' for h in new))
     os.replace(out + '.tmp', out)
+def drop(name, horses, betfair, clean):
+    """Take today's runners that have run since our results out of a list built from older results: we no longer know their last run."""
+    path = os.path.join(OUTDIR, name)
+    if not horses or not os.path.exists(path): return 0
+    lines = open(path, encoding='utf-8', newline='').read().split('\r\n'); gone = {betfair.get(B.key(h)) or clean(h) for h in horses}
+    keep = [l for i, l in enumerate(lines) if not (i and l and l.split(',')[1] in gone)]
+    if len(keep) < len(lines):
+        with open(path + '.tmp', 'w', encoding='utf-8', newline='') as f: f.write('\r\n'.join(keep))
+        os.replace(path + '.tmp', path)
+    return len(lines) - len(keep)
 def main(today):
     C = cards()
     if any(c['date'][:10] != today.isoformat() for c in C): raise SystemExit('the racecards are for another day')
     H, newest = history([r for y in range(FIRST, today.year + 1) for r in load(y)], today)
     if not newest: raise SystemExit('no results found')
-    yard, regs, info = pick(H, read_before(), C, today); print(f'results to {newest[:10]} |', ' | '.join(f'{k} {v}' for k, v in info.items())); print(f'New Yard {len(yard)} horses | Course Regulars {len(regs)} horses')
+    yard, regs, info, ran = pick(H, read_before(), C, today); print(f'results to {newest[:10]} |', ' | '.join(f'{k} {v}' for k, v in info.items())); print(f'New Yard {len(yard)} horses | Course Regulars {len(regs)} horses')
     if len(yard) > 25 or len(yard) > .06 * max(info['checked for a new yard'], 1) + 5: raise SystemExit('far too many new yards: trainer names are not matching')
     if len(regs) > 40: raise SystemExit('far too many course regulars')
     if info['runners'] >= 50 and info['known horses'] < .5 * info['runners']: raise SystemExit('too few horses recognised')
     write('new_yard.csv', 'NewYard', 'BACK', yard); write('course_regulars.csv', 'CourseRegulars', 'LAY', regs); open(STAMP, 'w').write(today.isoformat() + '\n')
+    print('taken off older lists because they have run since:', ' | '.join(f'{n} {drop(n, ran, *names())}' for n in ('chase_to_hurdles.csv', 'quiet_runs.csv')))
 if __name__ == '__main__':
     target = D.date.fromisoformat(os.environ['TODAY']) if os.environ.get('TODAY') else D.datetime.now(D.timezone.utc).date() + D.timedelta(days=DAY == 'tomorrow')
     try: main(target)

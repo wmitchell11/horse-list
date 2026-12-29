@@ -1,7 +1,8 @@
-"""Builds new_yard.csv, course_regulars.csv and first_timers.csv from today's racecards (theracingapi.com, free plan) and the results history.
+"""Builds new_yard.csv, course_regulars.csv, first_timers.csv and dark_horses.csv from today's racecards (theracingapi.com, free plan) and the results history.
 Rules fixed 27 Dec 2026. New Yard: first run for a new trainer, last run within 100 days. Course Regulars: handicap, held up in
 60%+ of its last five commented runs, two or more earlier wins at today's course (flat and jumps counted apart).
-First-Timers: no earlier run in Britain or Ireland, not a handicap.
+First-Timers: no earlier run in Britain or Ireland, not a handicap. Dark Horses: the First-Timers, plus any horse having its first run for a
+new trainer, however long since its last run.
 The login comes from two GitHub secrets and is never printed. Only horse names and counts are published, never racecard data.
 If anything looks wrong it stops with an error. Lists already built for the day stay; older ones are emptied, so an old name is never bet."""
 import base64, collections, csv, datetime as D, json, os, re, urllib.error, urllib.request
@@ -67,7 +68,7 @@ def history(rows, today):
         if not seen[crs]: continue
         com = (com or '').lower(); H[B.key(horse), dam_key(dam)][date, off] = (date[:10], seen[crs], code(typ), pos == '1', '-' if len(com) <= 5 else '1' if HELD.search(com) else '0', tr); newest = max(newest, date)
     return {k: [v[q] for q in sorted(v)] for k, v in H.items()}, newest
-def pick(H, before, C, today):
+def pick(H, before, C, today, old={}):
     names = collections.defaultdict(list); info = collections.Counter(); yard = []; regs = []; ran = set(); first = []
     for k in H: names[k[0]].append(k)
     for k in before:
@@ -79,7 +80,7 @@ def pick(H, before, C, today):
             if (today - day(b[0])).days <= 60 and not same_yard(a[5], b[5]): moves[ykey(a[5]), ykey(b[5])] += 1
         for r in v:
             if (today - day(r[0])).days <= 120: horses[ykey(r[5])].add(k)
-    cand = []
+    cand = []; dcand = []
     for c in C:
         crs = B.course(c['course']); info['races'] += 1
         if crs not in B.TRACKS: info['races at unknown courses'] += 1; continue
@@ -97,6 +98,10 @@ def pick(H, before, C, today):
             if v and gap <= 100 and r.get('trainer') and v[-1][5]:
                 info['checked for a new yard'] += 1
                 if not same_yard(v[-1][5], r['trainer']): cand.append((r['horse'], v[-1][5], r['trainer']))
+            last = v[-1][5] if v else old.get(k, '')       # Dark Horses: a new trainer after any gap
+            if last and r.get('trainer'):
+                info['checked for Dark Horses'] += 1
+                if not same_yard(last, r['trainer']): dcand.append((r['horse'], last, r['trainer']))
             if hc:
                 wins, flags = before.get(k, ({}, '')); w = wins.get((crs, cd), 0) + sum(x[3] for x in v if (x[1], x[2]) == (crs, cd))
                 f = [x for x in (flags + ''.join(x[4] for x in v))[-5:] if x != '-']; info['handicap runners'] += 1; info['handicap runners with 2+ wins here'] += w >= 2
@@ -106,7 +111,14 @@ def pick(H, before, C, today):
         p = ykey(a), ykey(b); n = moves[p] + today_moves[p]
         if n >= 5 and n >= .5 * max(len(horses[p[0]]), 1): info['skipped: whole yard changed hands'] += 1
         else: yard.append(h)
-    return yard, regs, info, ran, first
+    dark = list(first); dmoves = collections.Counter((ykey(a), ykey(b)) for _, a, b in dcand)
+    for h, a, b in dcand:
+        p = ykey(a), ykey(b); n = moves[p] + dmoves[p]
+        if not (n >= 5 and n >= .5 * max(len(horses[p[0]]), 1)): dark.append(h)
+    return yard, regs, info, ran, first, dark
+def read_trainers():
+    """The last trainer of every horse whose latest run was before FIRST."""
+    return {(h, dam): t for h, dam, t in csv.reader(open(os.path.join(HERE, 'trainers_before.csv'), encoding='utf-8'))}
 def read_before():
     out = {}
     for h, dam, wins, flags in csv.reader(open(os.path.join(HERE, 'cards_before.csv'), encoding='utf-8')):
@@ -133,16 +145,17 @@ def main(today):
     if any(c['date'][:10] != today.isoformat() for c in C): raise SystemExit('the racecards are for another day')
     H, newest = history([r for y in range(FIRST, today.year + 1) for r in load(y)], today)
     if not newest: raise SystemExit('no results found')
-    yard, regs, info, ran, first = pick(H, read_before(), C, today); print(f'results to {newest[:10]} |', ' | '.join(f'{k} {v}' for k, v in info.items())); print(f'New Yard {len(yard)} horses | Course Regulars {len(regs)} horses | First-Timers {len(first)} horses')
-    if len(first) > .3 * info['runners'] + 5: print('far too many first-timers: list left empty'); first = []
+    yard, regs, info, ran, first, dark = pick(H, read_before(), C, today, read_trainers()); print(f'results to {newest[:10]} |', ' | '.join(f'{k} {v}' for k, v in info.items())); print(f'New Yard {len(yard)} horses | Course Regulars {len(regs)} horses | First-Timers {len(first)} horses | Dark Horses {len(dark)} horses')
+    if len(first) > .3 * info['runners'] + 5: print('far too many first-timers: list left empty'); first = []; dark = []
+    if len(dark) - len(first) > .12 * max(info['checked for Dark Horses'], 1) + 8: print('far too many new trainers for Dark Horses: list left empty'); dark = []
     if len(yard) > 25 or len(yard) > .06 * max(info['checked for a new yard'], 1) + 5: raise SystemExit('far too many new yards: trainer names are not matching')
     if len(regs) > 40: raise SystemExit('far too many course regulars')
     if info['runners'] >= 50 and info['known horses'] < .5 * info['runners']: raise SystemExit('too few horses recognised')
-    write('new_yard.csv', 'NewYard', 'BACK', yard); write('course_regulars.csv', 'CourseRegulars', 'LAY', regs); write('first_timers.csv', 'FirstTimers', 'LAY', first, 'PLACE'); open(STAMP, 'w').write(today.isoformat() + '\n')
+    write('new_yard.csv', 'NewYard', 'BACK', yard); write('course_regulars.csv', 'CourseRegulars', 'LAY', regs); write('first_timers.csv', 'FirstTimers', 'LAY', first, 'PLACE'); write('dark_horses.csv', 'DarkHorses', 'BACK', dark); open(STAMP, 'w').write(today.isoformat() + '\n')
     print('taken off older lists because they have run since:', ' | '.join(f'{n} {drop(n, ran, *names())}' for n in ('chase_to_hurdles.csv', 'quiet_runs.csv')))
 if __name__ == '__main__':
     target = D.date.fromisoformat(os.environ['TODAY']) if os.environ.get('TODAY') else D.datetime.now(D.timezone.utc).date() + D.timedelta(days=DAY == 'tomorrow')
     try: main(target)
     except BaseException:
-        if not os.path.exists(STAMP) or open(STAMP).read().strip() != target.isoformat(): write('new_yard.csv', 'NewYard', 'BACK', []); write('course_regulars.csv', 'CourseRegulars', 'LAY', []); write('first_timers.csv', 'FirstTimers', 'LAY', [], 'PLACE'); print('lists emptied')
+        if not os.path.exists(STAMP) or open(STAMP).read().strip() != target.isoformat(): write('new_yard.csv', 'NewYard', 'BACK', []); write('course_regulars.csv', 'CourseRegulars', 'LAY', []); write('first_timers.csv', 'FirstTimers', 'LAY', [], 'PLACE'); write('dark_horses.csv', 'DarkHorses', 'BACK', []); print('lists emptied')
         raise

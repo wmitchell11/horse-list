@@ -1,11 +1,12 @@
 Provider,SelectionName,MarketType,BetType
 QuietRuns,A Mayo Breeze,WIN,BACK
-QuietRuns,AFIF,WIN,BACK
 QuietRuns,Aaron,WIN,BACK
 QuietRuns,Act Of Honor,WIN,BACK
 QuietRuns,Action Reaction,WIN,BACK
+QuietRuns,Additional Time,WIN,BACK
 QuietRuns,Adelaides Turn,WIN,BACK
 QuietRuns,Adores,WIN,BACK
+QuietRuns,Afraidso,WIN,BACK
 QuietRuns,Afraj,WIN,BACK
 QuietRuns,Al Aali,WIN,BACK
 QuietRuns,Al Jabbar,WIN,BACK
@@ -16,9 +17,7 @@ QuietRuns,All Night Revival,WIN,BACK
 QuietRuns,Almeirinda,WIN,BACK
 QuietRuns,Always Changing,WIN,BACK
 QuietRuns,Alzurs Thunder,WIN,BACK
-QuietRuns,Am I Bovvered,WIN,BACK
 QuietRuns,Amber Ocean,WIN,BACK
-QuietRuns,Amina,WIN,BACK
 QuietRuns,Anaverna,WIN,BACK
 QuietRuns,Angel Harry,WIN,BACK
 QuietRuns,Angel Of Heaven,WIN,BACK
@@ -47,12 +46,14 @@ QuietRuns,Back Swath,WIN,BACK
 QuietRuns,Backstage Pass,WIN,BACK
 QuietRuns,Bajan Bambi,WIN,BACK
 QuietRuns,Ballysax Boo,WIN,BACK
-QuietRuns,Bami,WIN,BACK
+QuietRuns,Ballyshannon Lilly,WIN,BACK
 QuietRuns,Bang To Rights,WIN,BACK
 QuietRuns,Banish Misfortune,WIN,BACK
 QuietRuns,Banner Babe,WIN,BACK
+QuietRuns,Barton Pass,WIN,BACK
+QuietRuns,Basics,WIN,BACK
 QuietRuns,Basilano,WIN,BACK
-QuietRuns,Battle Hymn,WIN,BACK
+QuietRuns,Battlefield Boy,WIN,BACK
 QuietRuns,Bay Brook,WIN,BACK
 QuietRuns,Bay Royale,WIN,BACK
 QuietRuns,Baysline,WIN,BACK
@@ -60,14 +61,15 @@ QuietRuns,Be Patient,WIN,BACK
 QuietRuns,Bearing In Time,WIN,BACK
 QuietRuns,Beauty Box,WIN,BACK
 QuietRuns,Bebe And Bean,WIN,BACK
+QuietRuns,Becca Sommers,WIN,BACK
 QuietRuns,Bellas Path,WIN,BACK
 QuietRuns,Belle Island,WIN,BACK
+QuietRuns,Belltony,WIN,BACK
 QuietRuns,Belvedere Bhoy,WIN,BACK
 QuietRuns,Benefacta,WIN,BACK
 QuietRuns,Berkshire Woody,WIN,BACK
 QuietRuns,Betterluckthistime,WIN,BACK
 QuietRuns,Between Friends,WIN,BACK
-QuietRuns,Billey Shiftit,WIN,BACK
 QuietRuns,Bint Kilfrush,WIN,BACK
 QuietRuns,Bintaryana,WIN,BACK
 QuietRuns,Black Gem,WIN,BACK
@@ -78,7 +80,6 @@ QuietRuns,Blue Aria,WIN,BACK
 QuietRuns,Blue Boy Junior,WIN,BACK
 QuietRuns,Blue Orquidea,WIN,BACK
 QuietRuns,Blue Sign,WIN,BACK
-QuietRuns,Blues Street,WIN,BACK
 QuietRuns,Bobbigrey,WIN,BACK
 QuietRuns,Bobbys Pride,WIN,BACK
 QuietRuns,Bold Reflection,WIN,BACK
@@ -96,7 +97,6 @@ QuietRuns,Brigids Charm,WIN,BACK
 QuietRuns,Bring Her Home,WIN,BACK
 QuietRuns,Bring On The Night,WIN,BACK
 QuietRuns,Brondesbury,WIN,BACK
-QuietRuns,Bumaan,WIN,BACK
 QuietRuns,Burrows Silver,WIN,BACK
 QuietRuns,California Baby,WIN,BACK
 QuietRuns,Callisto Queen,WIN,BACK
@@ -120,6 +120,7 @@ QuietRuns,Caturra Lights,WIN,BACK
 QuietRuns,Cayo Pirata,WIN,BACK
 QuietRuns,Celtic Priestess,WIN,BACK
 QuietRuns,Chain Of Destiny,WIN,BACK
+QuietRuns,Changeyourstars,WIN,BACK
 QuietRuns,Changing Direction,WIN,BACK
 QuietRuns,Charlemont Gg,WIN,BACK
 QuietRuns,Chase The Moon,WIN,BACK
@@ -129,14 +130,15 @@ QuietRuns,Chico Guapo,WIN,BACK
 QuietRuns,Chin Chin Ginny,WIN,BACK
 QuietRuns,Churchfield Lady,WIN,BACK
 QuietRuns,Churchills Spirit,WIN,BACK
+QuietRuns,Churchroad Harry,WIN,BACK
 QuietRuns,Cilician,WIN,BACK
 QuietRuns,Clash Of Hearts,WIN,BACK
-QuietRuns,Clear Sky,WIN,BACK
+QuietRuns,Classic Bellini,WIN,BACK
+QuietRuns,Claude Du Val,WIN,BACK
 QuietRuns,Close To Me,WIN,BACK
 QuietRuns,Cloudy Rosie,WIN,BACK
 QuietRuns,Coatimundi,WIN,BACK
 QuietRuns,Cold Old Fire,WIN,BACK
-QuietRuns,Colegram,WIN,BACK
 QuietRuns,Colossal Impact,WIN,BACK
 QuietRuns,Colwyn Bay,WIN,BACK
 QuietRuns,Company Charge,WIN,BACK
@@ -157,7 +159,6 @@ QuietRuns,Dame In Disguise,WIN,BACK
 QuietRuns,Dance Hello,WIN,BACK
 QuietRuns,Dancing Fruits,WIN,BACK
 QuietRuns,Danger Bay,WIN,BACK
-QuietRuns,Danny The Champ,WIN,BACK
 QuietRuns,Dar Toungi,WIN,BACK
 QuietRuns,Dark Angel Light,WIN,BACK
 QuietRuns,Dark Brunette,WIN,BACK
@@ -228,6 +229,7 @@ QuietRuns,Fillipas,WIN,BACK
 QuietRuns,Fine Line,WIN,BACK
 QuietRuns,Fine Thing,WIN,BACK
 QuietRuns,Finnfaraway,WIN,BACK
+QuietRuns,Fly Away Home,WIN,BACK
 QuietRuns,Forbidden,WIN,BACK
 QuietRuns,Fort Star,WIN,BACK
 QuietRuns,Fortunas Dream,WIN,BACK
@@ -248,19 +250,17 @@ QuietRuns,Giants Way,WIN,BACK
 QuietRuns,Gillali Lass,WIN,BACK
 QuietRuns,Glacius,WIN,BACK
 QuietRuns,Glamorous Wild,WIN,BACK
-QuietRuns,Glancing Back,WIN,BACK
 QuietRuns,Glenmalure Lady,WIN,BACK
 QuietRuns,Global Twilight,WIN,BACK
 QuietRuns,Go Ask Alice,WIN,BACK
 QuietRuns,Go Go Girl,WIN,BACK
-QuietRuns,Go Kylie Go,WIN,BACK
 QuietRuns,God Of Titans,WIN,BACK
 QuietRuns,Godspeed Girl,WIN,BACK
 QuietRuns,Gold Digger,WIN,BACK
 QuietRuns,Golden Caviar,WIN,BACK
 QuietRuns,Golden Eagle,WIN,BACK
 QuietRuns,Goliath Flight,WIN,BACK
-QuietRuns,Gonewild,WIN,BACK
+QuietRuns,Good Bye Girl,WIN,BACK
 QuietRuns,Goodwood Galaxy,WIN,BACK
 QuietRuns,Goodwood Meteor,WIN,BACK
 QuietRuns,Goofy Gander,WIN,BACK
@@ -270,17 +270,17 @@ QuietRuns,Gravastar,WIN,BACK
 QuietRuns,Great Barrier Reef,WIN,BACK
 QuietRuns,Great Oak,WIN,BACK
 QuietRuns,Green Sovereign,WIN,BACK
-QuietRuns,Green Star,WIN,BACK
 QuietRuns,Guilty Verdict,WIN,BACK
 QuietRuns,Gut Reaction,WIN,BACK
 QuietRuns,Halla Bil Zain,WIN,BACK
 QuietRuns,Halon Bay,WIN,BACK
-QuietRuns,Handfulofpromises,WIN,BACK
 QuietRuns,Handsoffshesmine,WIN,BACK
 QuietRuns,Hardy Stuff,WIN,BACK
 QuietRuns,Harrow On The Hill,WIN,BACK
+QuietRuns,Harzandacassandra,WIN,BACK
 QuietRuns,Hawthorn Road,WIN,BACK
 QuietRuns,Hello Friend,WIN,BACK
+QuietRuns,Helvellyn,WIN,BACK
 QuietRuns,Hey Boo,WIN,BACK
 QuietRuns,Hey Dude,WIN,BACK
 QuietRuns,Hey Stella,WIN,BACK
@@ -313,7 +313,6 @@ QuietRuns,Issys Gift,WIN,BACK
 QuietRuns,Issys Lad,WIN,BACK
 QuietRuns,Italy,WIN,BACK
 QuietRuns,Its My Twist,WIN,BACK
-QuietRuns,Its Only A Game,WIN,BACK
 QuietRuns,Its Time To Leave,WIN,BACK
 QuietRuns,Ive Been Dreaming,WIN,BACK
 QuietRuns,Jack Major,WIN,BACK
@@ -326,7 +325,9 @@ QuietRuns,Jampot Lane,WIN,BACK
 QuietRuns,Jarrive De Mee,WIN,BACK
 QuietRuns,Jess Abi,WIN,BACK
 QuietRuns,Jet Noir,WIN,BACK
+QuietRuns,Jetaway Mountain,WIN,BACK
 QuietRuns,Jetson Jane,WIN,BACK
+QuietRuns,Jevon,WIN,BACK
 QuietRuns,Jim Santiago Bowie,WIN,BACK
 QuietRuns,Johnnys Belle,WIN,BACK
 QuietRuns,Jolissaint,WIN,BACK
@@ -347,7 +348,6 @@ QuietRuns,Kaspar Des Bordes,WIN,BACK
 QuietRuns,Katie Louise,WIN,BACK
 QuietRuns,Keep Off The Sugar,WIN,BACK
 QuietRuns,Kelvin Forlonge,WIN,BACK
-QuietRuns,Kenergy,WIN,BACK
 QuietRuns,Kennington,WIN,BACK
 QuietRuns,Keogie,WIN,BACK
 QuietRuns,Keplers Law,WIN,BACK
@@ -363,6 +363,8 @@ QuietRuns,Klein Blue,WIN,BACK
 QuietRuns,Knightlight,WIN,BACK
 QuietRuns,Kodi K,WIN,BACK
 QuietRuns,Koge,WIN,BACK
+QuietRuns,Ksar Fatal,WIN,BACK
+QuietRuns,Kupka Vallis,WIN,BACK
 QuietRuns,La Lunita,WIN,BACK
 QuietRuns,Lady Iman,WIN,BACK
 QuietRuns,Lady In The Gods,WIN,BACK
@@ -398,12 +400,12 @@ QuietRuns,Little Diva,WIN,BACK
 QuietRuns,Locquirec,WIN,BACK
 QuietRuns,Lone Ash Lad,WIN,BACK
 QuietRuns,Longevity,WIN,BACK
-QuietRuns,Looks Likely,WIN,BACK
 QuietRuns,Lopefernza,WIN,BACK
 QuietRuns,Lori Darlin,WIN,BACK
 QuietRuns,Luminessa,WIN,BACK
 QuietRuns,Lunar Blossom,WIN,BACK
 QuietRuns,Lusted,WIN,BACK
+QuietRuns,Madame Luna,WIN,BACK
 QuietRuns,Maeva,WIN,BACK
 QuietRuns,Magical Moonlight,WIN,BACK
 QuietRuns,Magma Law,WIN,BACK
@@ -423,6 +425,7 @@ QuietRuns,Matada,WIN,BACK
 QuietRuns,Maw Can,WIN,BACK
 QuietRuns,Maybe Art,WIN,BACK
 QuietRuns,Mayo,WIN,BACK
+QuietRuns,Mc Swagger,WIN,BACK
 QuietRuns,Mcelhattan,WIN,BACK
 QuietRuns,Medran,WIN,BACK
 QuietRuns,Mehmas Engine,WIN,BACK
@@ -437,6 +440,7 @@ QuietRuns,Mia In Milan,WIN,BACK
 QuietRuns,Michaels Jet,WIN,BACK
 QuietRuns,Middlethird Marvel,WIN,BACK
 QuietRuns,Midnight Lexi,WIN,BACK
+QuietRuns,Midnight Reign,WIN,BACK
 QuietRuns,Midnight Steppers,WIN,BACK
 QuietRuns,Millies A Minx,WIN,BACK
 QuietRuns,Mina Bonita,WIN,BACK
@@ -450,15 +454,14 @@ QuietRuns,Miss Lalita,WIN,BACK
 QuietRuns,Miss Mendoza,WIN,BACK
 QuietRuns,Miss Miniver,WIN,BACK
 QuietRuns,Miss Roc On Sal,WIN,BACK
-QuietRuns,Mistletoe,WIN,BACK
 QuietRuns,Mmmbop,WIN,BACK
 QuietRuns,Mobadir,WIN,BACK
 QuietRuns,Moda Rosa,WIN,BACK
 QuietRuns,Monansunu,WIN,BACK
-QuietRuns,Moon Over Clyro,WIN,BACK
 QuietRuns,Moon Vega,WIN,BACK
 QuietRuns,Moonlight Molly,WIN,BACK
 QuietRuns,Moonlight Warrior,WIN,BACK
+QuietRuns,Morale Boost,WIN,BACK
 QuietRuns,Mortubo,WIN,BACK
 QuietRuns,Mosstown Mill,WIN,BACK
 QuietRuns,Moulin Labbe,WIN,BACK
@@ -467,9 +470,11 @@ QuietRuns,Mozarts Song,WIN,BACK
 QuietRuns,Mrs Maisel,WIN,BACK
 QuietRuns,Mrs Pen,WIN,BACK
 QuietRuns,Muddy Nora,WIN,BACK
+QuietRuns,Muscadet,WIN,BACK
 QuietRuns,Music Academy,WIN,BACK
 QuietRuns,My Mate Fitz,WIN,BACK
 QuietRuns,Myrrh,WIN,BACK
+QuietRuns,Mystery Decision,WIN,BACK
 QuietRuns,Mystic Music,WIN,BACK
 QuietRuns,Mythological Star,WIN,BACK
 QuietRuns,Mytimetoshine,WIN,BACK
@@ -477,6 +482,7 @@ QuietRuns,Name The Day,WIN,BACK
 QuietRuns,Nando The Great,WIN,BACK
 QuietRuns,Neat As A Pin,WIN,BACK
 QuietRuns,Nebbia,WIN,BACK
+QuietRuns,New Radical,WIN,BACK
 QuietRuns,New World Order,WIN,BACK
 QuietRuns,Nicky Larson,WIN,BACK
 QuietRuns,Nidal,WIN,BACK
@@ -487,7 +493,9 @@ QuietRuns,No Mon No Fun,WIN,BACK
 QuietRuns,Noble Don,WIN,BACK
 QuietRuns,Noble Gentleman,WIN,BACK
 QuietRuns,Noble Venture,WIN,BACK
+QuietRuns,Noble Way,WIN,BACK
 QuietRuns,Not So Proper,WIN,BACK
+QuietRuns,Nothingbutadream,WIN,BACK
 QuietRuns,Nothintodowithme,WIN,BACK
 QuietRuns,Novah,WIN,BACK
 QuietRuns,Now So Jake,WIN,BACK
@@ -499,7 +507,6 @@ QuietRuns,Nyra,WIN,BACK
 QuietRuns,Obsidian Verse,WIN,BACK
 QuietRuns,Off We Go,WIN,BACK
 QuietRuns,Oh So Slow Sloth,WIN,BACK
-QuietRuns,Old Court,WIN,BACK
 QuietRuns,Omissions,WIN,BACK
 QuietRuns,On Target,WIN,BACK
 QuietRuns,On The Steel,WIN,BACK
@@ -531,8 +538,6 @@ QuietRuns,Poet Laureate,WIN,BACK
 QuietRuns,Poets Creek,WIN,BACK
 QuietRuns,Poets Gale,WIN,BACK
 QuietRuns,Port Of Entry,WIN,BACK
-QuietRuns,Praying For Time,WIN,BACK
-QuietRuns,Precious Sapphire,WIN,BACK
 QuietRuns,Princess Rosie,WIN,BACK
 QuietRuns,Private Peaceful,WIN,BACK
 QuietRuns,Probation,WIN,BACK
@@ -551,11 +556,12 @@ QuietRuns,Ravens Call,WIN,BACK
 QuietRuns,Raybiya,WIN,BACK
 QuietRuns,Red Ned,WIN,BACK
 QuietRuns,Redrosecastana,WIN,BACK
-QuietRuns,Regal Thunder,WIN,BACK
 QuietRuns,Regatta,WIN,BACK
 QuietRuns,Renes Gold,WIN,BACK
 QuietRuns,Revelator,WIN,BACK
+QuietRuns,Rich Treasure,WIN,BACK
 QuietRuns,Rightwillbedone,WIN,BACK
+QuietRuns,Ring Of Kerry,WIN,BACK
 QuietRuns,River Ore,WIN,BACK
 QuietRuns,Roaring Conquest,WIN,BACK
 QuietRuns,Roccapina,WIN,BACK
@@ -567,6 +573,7 @@ QuietRuns,Rossie Girl,WIN,BACK
 QuietRuns,Royal Soldier,WIN,BACK
 QuietRuns,Royale Union,WIN,BACK
 QuietRuns,Ruby Moon,WIN,BACK
+QuietRuns,Ruby Punch,WIN,BACK
 QuietRuns,Rubys Legacy,WIN,BACK
 QuietRuns,Rue De Lota,WIN,BACK
 QuietRuns,Rulers Pride,WIN,BACK
@@ -578,7 +585,6 @@ QuietRuns,San Jose,WIN,BACK
 QuietRuns,Sancerre Rock,WIN,BACK
 QuietRuns,Sanny Doo,WIN,BACK
 QuietRuns,Saoirses Choice,WIN,BACK
-QuietRuns,Saporetti,WIN,BACK
 QuietRuns,Sapphire Princess,WIN,BACK
 QuietRuns,Sassy Boom,WIN,BACK
 QuietRuns,Saxon Crest,WIN,BACK
@@ -593,6 +599,7 @@ QuietRuns,Sequential,WIN,BACK
 QuietRuns,Serragasso,WIN,BACK
 QuietRuns,Set To Win,WIN,BACK
 QuietRuns,Seven Stars,WIN,BACK
+QuietRuns,Shade Of Winter,WIN,BACK
 QuietRuns,Shady Dame,WIN,BACK
 QuietRuns,Shamalza,WIN,BACK
 QuietRuns,Shanlieve,WIN,BACK
@@ -605,10 +612,10 @@ QuietRuns,Shuil Swift,WIN,BACK
 QuietRuns,Signora,WIN,BACK
 QuietRuns,Silent Wisdom,WIN,BACK
 QuietRuns,Silk Twist,WIN,BACK
+QuietRuns,Silks Legacy,WIN,BACK
 QuietRuns,Silver Cuff,WIN,BACK
 QuietRuns,Silverhillsox,WIN,BACK
 QuietRuns,Simbas Gift,WIN,BACK
-QuietRuns,Sing Hallelujah,WIN,BACK
 QuietRuns,Siofra Beag,WIN,BACK
 QuietRuns,Sioux Falls,WIN,BACK
 QuietRuns,Siren Suit,WIN,BACK
@@ -656,9 +663,9 @@ QuietRuns,Take The Free,WIN,BACK
 QuietRuns,Tales Of Bravery,WIN,BACK
 QuietRuns,Tansy Lane,WIN,BACK
 QuietRuns,Tax Me Later,WIN,BACK
+QuietRuns,Terrano,WIN,BACK
 QuietRuns,Thai Princess,WIN,BACK
 QuietRuns,Thalara,WIN,BACK
-QuietRuns,Thats It Girl,WIN,BACK
 QuietRuns,The Dancen Kid,WIN,BACK
 QuietRuns,The Doonan,WIN,BACK
 QuietRuns,The Hatchet,WIN,BACK
@@ -671,6 +678,7 @@ QuietRuns,The Monkey King,WIN,BACK
 QuietRuns,The Pipers Call,WIN,BACK
 QuietRuns,The President,WIN,BACK
 QuietRuns,The Shanachie,WIN,BACK
+QuietRuns,The Sky At Night,WIN,BACK
 QuietRuns,Thecouncillorswife,WIN,BACK
 QuietRuns,Thedreamistilalive,WIN,BACK
 QuietRuns,Thelittlevillager,WIN,BACK
@@ -685,11 +693,11 @@ QuietRuns,Thunder Goddess,WIN,BACK
 QuietRuns,Time Loop,WIN,BACK
 QuietRuns,Time To Climb,WIN,BACK
 QuietRuns,Timmie Two,WIN,BACK
-QuietRuns,Timmys Jet Away,WIN,BACK
 QuietRuns,Too Darn Spicy,WIN,BACK
 QuietRuns,Too Many Spirits,WIN,BACK
 QuietRuns,Topaz,WIN,BACK
 QuietRuns,Touleen,WIN,BACK
+QuietRuns,Toye Stud,WIN,BACK
 QuietRuns,Tres Bien,WIN,BACK
 QuietRuns,Trinity Belle,WIN,BACK
 QuietRuns,Triple Edge,WIN,BACK
@@ -705,6 +713,7 @@ QuietRuns,Two Can Plan,WIN,BACK
 QuietRuns,Two Steppin,WIN,BACK
 QuietRuns,Undertheinfluence,WIN,BACK
 QuietRuns,Undiscovered,WIN,BACK
+QuietRuns,Unfold,WIN,BACK
 QuietRuns,Unidos,WIN,BACK
 QuietRuns,Unique Procedure,WIN,BACK
 QuietRuns,Up The Hill,WIN,BACK
@@ -719,6 +728,7 @@ QuietRuns,Victorian Rose,WIN,BACK
 QuietRuns,Victorious Star,WIN,BACK
 QuietRuns,Vincenzo Bellini,WIN,BACK
 QuietRuns,Vinery,WIN,BACK
+QuietRuns,Vinted Vinnie,WIN,BACK
 QuietRuns,Wagyu Star,WIN,BACK
 QuietRuns,Walk In The Clouds,WIN,BACK
 QuietRuns,Wannabe Sporty,WIN,BACK
@@ -729,6 +739,7 @@ QuietRuns,Water Angel,WIN,BACK
 QuietRuns,Watercraft,WIN,BACK
 QuietRuns,Way Of The Will,WIN,BACK
 QuietRuns,Wee Fallon,WIN,BACK
+QuietRuns,Well Eliot,WIN,BACK
 QuietRuns,West Byfleet,WIN,BACK
 QuietRuns,Westbrooke Boy,WIN,BACK
 QuietRuns,Wezzeer,WIN,BACK
@@ -738,8 +749,6 @@ QuietRuns,Whinny Houston,WIN,BACK
 QuietRuns,White Noise,WIN,BACK
 QuietRuns,Whiteoak Duffy,WIN,BACK
 QuietRuns,Wild Ridge,WIN,BACK
-QuietRuns,Wildes Legacy,WIN,BACK
-QuietRuns,Wilstar,WIN,BACK
 QuietRuns,Windy Grey,WIN,BACK
 QuietRuns,Wings Of The Glen,WIN,BACK
 QuietRuns,Winnies Wish,WIN,BACK

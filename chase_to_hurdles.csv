@@ -1,6 +1,7 @@
 Provider,SelectionName,MarketType,BetType
 ChaseToHurdles,A Definite Getaway,WIN,LAY
 ChaseToHurdles,A Dublin Job,WIN,LAY
+ChaseToHurdles,A Good Yomp,WIN,LAY
 ChaseToHurdles,A Great Excuse,WIN,LAY
 ChaseToHurdles,A Jet Of Our Own,WIN,LAY
 ChaseToHurdles,A Little Something,WIN,LAY
@@ -167,6 +168,7 @@ ChaseToHurdles,Ballagh Star,WIN,LAY
 ChaseToHurdles,Ballin Bay,WIN,LAY
 ChaseToHurdles,Ballingurteen,WIN,LAY
 ChaseToHurdles,Ballinoulart,WIN,LAY
+ChaseToHurdles,Bally Free,WIN,LAY
 ChaseToHurdles,Ballybawn Belter,WIN,LAY
 ChaseToHurdles,Ballybay,WIN,LAY
 ChaseToHurdles,Ballybeen,WIN,LAY
@@ -202,6 +204,7 @@ ChaseToHurdles,Bardenstown Lad,WIN,LAY
 ChaseToHurdles,Barely Made It,WIN,LAY
 ChaseToHurdles,Barley Lane,WIN,LAY
 ChaseToHurdles,Barlovento,WIN,LAY
+ChaseToHurdles,Barnahash Mason,WIN,LAY
 ChaseToHurdles,Barnpark,WIN,LAY
 ChaseToHurdles,Barrow Ranger,WIN,LAY
 ChaseToHurdles,Barry Fife,WIN,LAY
@@ -545,7 +548,6 @@ ChaseToHurdles,Cobblers Boy,WIN,LAY
 ChaseToHurdles,Cocoplum,WIN,LAY
 ChaseToHurdles,Cocovic,WIN,LAY
 ChaseToHurdles,Col Du Pre,WIN,LAY
-ChaseToHurdles,Colby Mayfield,WIN,LAY
 ChaseToHurdles,Cold Old Fire,WIN,LAY
 ChaseToHurdles,Collaborative,WIN,LAY
 ChaseToHurdles,Collectors Item,WIN,LAY
@@ -922,7 +924,6 @@ ChaseToHurdles,Finn Lough,WIN,LAY
 ChaseToHurdles,Finnfaraway,WIN,LAY
 ChaseToHurdles,Fire Coral,WIN,LAY
 ChaseToHurdles,Firefly Lane,WIN,LAY
-ChaseToHurdles,Firefox,WIN,LAY
 ChaseToHurdles,Firm But Fair,WIN,LAY
 ChaseToHurdles,First Angel,WIN,LAY
 ChaseToHurdles,First Confession,WIN,LAY
@@ -949,6 +950,7 @@ ChaseToHurdles,Flying Skipper,WIN,LAY
 ChaseToHurdles,Focus Point,WIN,LAY
 ChaseToHurdles,Folie Golith,WIN,LAY
 ChaseToHurdles,Follow Charlie,WIN,LAY
+ChaseToHurdles,Follow The Plan,WIN,LAY
 ChaseToHurdles,Follow Your Luck,WIN,LAY
 ChaseToHurdles,Followango,WIN,LAY
 ChaseToHurdles,Followcato,WIN,LAY
@@ -1049,6 +1051,7 @@ ChaseToHurdles,Generous Risk,WIN,LAY
 ChaseToHurdles,Genois,WIN,LAY
 ChaseToHurdles,Gentleman De Mee,WIN,LAY
 ChaseToHurdles,Gentleman De Reve,WIN,LAY
+ChaseToHurdles,Gentleman Jacques,WIN,LAY
 ChaseToHurdles,Gentleman Toboot,WIN,LAY
 ChaseToHurdles,Georges Lad,WIN,LAY
 ChaseToHurdles,Georges Saint,WIN,LAY
@@ -1137,6 +1140,7 @@ ChaseToHurdles,Grand Clermont,WIN,LAY
 ChaseToHurdles,Grand Garcon,WIN,LAY
 ChaseToHurdles,Grand Geste,WIN,LAY
 ChaseToHurdles,Grand Sabre,WIN,LAY
+ChaseToHurdles,Grand Teton,WIN,LAY
 ChaseToHurdles,Grandads Cap,WIN,LAY
 ChaseToHurdles,Grandeur Dame,WIN,LAY
 ChaseToHurdles,Grange Soldier,WIN,LAY
@@ -1340,6 +1344,7 @@ ChaseToHurdles,Ideallko,WIN,LAY
 ChaseToHurdles,Idy Wood,WIN,LAY
 ChaseToHurdles,If Not For Dylan,WIN,LAY
 ChaseToHurdles,Ifallgoeswell,WIN,LAY
+ChaseToHurdles,Ifan Full Pelt,WIN,LAY
 ChaseToHurdles,Ignore The Door,WIN,LAY
 ChaseToHurdles,Il Est Francais,WIN,LAY
 ChaseToHurdles,Il Etait Temps,WIN,LAY
@@ -1381,6 +1386,7 @@ ChaseToHurdles,Inedit De Mee,WIN,LAY
 ChaseToHurdles,Inflexible,WIN,LAY
 ChaseToHurdles,Inis Oirr,WIN,LAY
 ChaseToHurdles,Inishcorker,WIN,LAY
+ChaseToHurdles,Inishnabro,WIN,LAY
 ChaseToHurdles,Inothewayurthinkin,WIN,LAY
 ChaseToHurdles,Inox Allen,WIN,LAY
 ChaseToHurdles,Inside Man,WIN,LAY
@@ -1510,9 +1516,11 @@ ChaseToHurdles,John W Creasy,WIN,LAY
 ChaseToHurdles,Johnny Boy,WIN,LAY
 ChaseToHurdles,Johnny K,WIN,LAY
 ChaseToHurdles,Johnny M,WIN,LAY
+ChaseToHurdles,Johnny Moonshine,WIN,LAY
 ChaseToHurdles,Johnnys Jury,WIN,LAY
 ChaseToHurdles,Johnnywho,WIN,LAY
 ChaseToHurdles,Joie More,WIN,LAY
+ChaseToHurdles,Joining Force,WIN,LAY
 ChaseToHurdles,Joker De Mai,WIN,LAY
 ChaseToHurdles,Jolie Baie,WIN,LAY
 ChaseToHurdles,Jolie Jewel,WIN,LAY
@@ -1547,12 +1555,12 @@ ChaseToHurdles,Julius Des Pictons,WIN,LAY
 ChaseToHurdles,July Flower,WIN,LAY
 ChaseToHurdles,Jumble Light,WIN,LAY
 ChaseToHurdles,Jump Allen,WIN,LAY
-ChaseToHurdles,Jungle Boogie,WIN,LAY
 ChaseToHurdles,Jupiter Allen,WIN,LAY
 ChaseToHurdles,Jupiter Des Bordes,WIN,LAY
 ChaseToHurdles,Jupiter Des Mottes,WIN,LAY
 ChaseToHurdles,Jupiter Du Gite,WIN,LAY
 ChaseToHurdles,Juracique,WIN,LAY
+ChaseToHurdles,Jus De Citron,WIN,LAY
 ChaseToHurdles,Just A Memory,WIN,LAY
 ChaseToHurdles,Just Aidan,WIN,LAY
 ChaseToHurdles,Just An Artist,WIN,LAY
@@ -1618,6 +1626,7 @@ ChaseToHurdles,Katate Dori,WIN,LAY
 ChaseToHurdles,Kaviar Wood,WIN,LAY
 ChaseToHurdles,Kay Tara Tara,WIN,LAY
 ChaseToHurdles,Kayce Dutton,WIN,LAY
+ChaseToHurdles,Kayf Baha,WIN,LAY
 ChaseToHurdles,Kayf Dancer,WIN,LAY
 ChaseToHurdles,Kaylasjet,WIN,LAY
 ChaseToHurdles,Kazansky,WIN,LAY
@@ -1891,6 +1900,7 @@ ChaseToHurdles,Lord Accord,WIN,LAY
 ChaseToHurdles,Lord Baddesley,WIN,LAY
 ChaseToHurdles,Lord Lariat,WIN,LAY
 ChaseToHurdles,Lord Maher,WIN,LAY
+ChaseToHurdles,Lord Of All Saints,WIN,LAY
 ChaseToHurdles,Lord Of Cheshire,WIN,LAY
 ChaseToHurdles,Lord Roco,WIN,LAY
 ChaseToHurdles,Lord Rouge,WIN,LAY
@@ -2081,6 +2091,7 @@ ChaseToHurdles,Monbeg Genius,WIN,LAY
 ChaseToHurdles,Mongibello,WIN,LAY
 ChaseToHurdles,Monochromix,WIN,LAY
 ChaseToHurdles,Montecam,WIN,LAY
+ChaseToHurdles,Montgomery,WIN,LAY
 ChaseToHurdles,Montmartin,WIN,LAY
 ChaseToHurdles,Montregard,WIN,LAY
 ChaseToHurdles,Montys Star,WIN,LAY
@@ -2090,6 +2101,7 @@ ChaseToHurdles,Moon Phases,WIN,LAY
 ChaseToHurdles,Moonlit Potter,WIN,LAY
 ChaseToHurdles,Moonshine Man,WIN,LAY
 ChaseToHurdles,Moor End,WIN,LAY
+ChaseToHurdles,Moorefields,WIN,LAY
 ChaseToHurdles,Moorish Castle,WIN,LAY
 ChaseToHurdles,More Coko,WIN,LAY
 ChaseToHurdles,Morfee,WIN,LAY
@@ -2194,6 +2206,7 @@ ChaseToHurdles,Nights In Venice,WIN,LAY
 ChaseToHurdles,Nine Graces,WIN,LAY
 ChaseToHurdles,Nine Nine Nine,WIN,LAY
 ChaseToHurdles,Ninna Collina,WIN,LAY
+ChaseToHurdles,No Boundaries,WIN,LAY
 ChaseToHurdles,No But I Will,WIN,LAY
 ChaseToHurdles,No Drama This End,WIN,LAY
 ChaseToHurdles,No Flies On Him,WIN,LAY
@@ -2701,7 +2714,6 @@ ChaseToHurdles,Shuil Rocco,WIN,LAY
 ChaseToHurdles,Shuile Warrior,WIN,LAY
 ChaseToHurdles,Shuttle Diplomacy,WIN,LAY
 ChaseToHurdles,Shy Love,WIN,LAY
-ChaseToHurdles,Siam Park,WIN,LAY
 ChaseToHurdles,Silent Dawn,WIN,LAY
 ChaseToHurdles,Silent Selector,WIN,LAY
 ChaseToHurdles,Silver Hill,WIN,LAY
@@ -2718,7 +2730,6 @@ ChaseToHurdles,Sir Tivo,WIN,LAY
 ChaseToHurdles,Sixandahalf,WIN,LAY
 ChaseToHurdles,Sixmilebridge,WIN,LAY
 ChaseToHurdles,Sizable Sam,WIN,LAY
-ChaseToHurdles,Ski Lodge,WIN,LAY
 ChaseToHurdles,Skin Full,WIN,LAY
 ChaseToHurdles,Skuna Bay,WIN,LAY
 ChaseToHurdles,Sky Lord,WIN,LAY
@@ -2771,6 +2782,7 @@ ChaseToHurdles,Sortudo,WIN,LAY
 ChaseToHurdles,Soul Icon,WIN,LAY
 ChaseToHurdles,Sound And Fury,WIN,LAY
 ChaseToHurdles,Sound As A Bell,WIN,LAY
+ChaseToHurdles,Sounds Victorius,WIN,LAY
 ChaseToHurdles,Southey,WIN,LAY
 ChaseToHurdles,Southfield Finale,WIN,LAY
 ChaseToHurdles,Southoftheborder,WIN,LAY
@@ -2796,11 +2808,13 @@ ChaseToHurdles,Sporting Glance,WIN,LAY
 ChaseToHurdles,Sportinthepark,WIN,LAY
 ChaseToHurdles,Spotty Dog,WIN,LAY
 ChaseToHurdles,Spread Boss Ted,WIN,LAY
+ChaseToHurdles,Springs A Girl,WIN,LAY
 ChaseToHurdles,Springt De La Mare,WIN,LAY
 ChaseToHurdles,Sputnik,WIN,LAY
 ChaseToHurdles,Squire Ohara,WIN,LAY
 ChaseToHurdles,St Anthonys Corner,WIN,LAY
 ChaseToHurdles,St Cuthberts Cave,WIN,LAY
+ChaseToHurdles,St Michaels Well,WIN,LAY
 ChaseToHurdles,Stadmallen,WIN,LAY
 ChaseToHurdles,Stans The Man,WIN,LAY
 ChaseToHurdles,Star Of Affinity,WIN,LAY
@@ -2817,6 +2831,7 @@ ChaseToHurdles,Steady The Ship,WIN,LAY
 ChaseToHurdles,Steal The Moves,WIN,LAY
 ChaseToHurdles,Stede Bonnet,WIN,LAY
 ChaseToHurdles,Steel Ally,WIN,LAY
+ChaseToHurdles,Steel Soldier,WIN,LAY
 ChaseToHurdles,Stellar Story,WIN,LAY
 ChaseToHurdles,Stellar Stream,WIN,LAY
 ChaseToHurdles,Stencil,WIN,LAY
@@ -2997,7 +3012,6 @@ ChaseToHurdles,The Widdow Maker,WIN,LAY
 ChaseToHurdles,The Winslow Boy,WIN,LAY
 ChaseToHurdles,Theatre Native,WIN,LAY
 ChaseToHurdles,Thecompanysergeant,WIN,LAY
-ChaseToHurdles,Thedevilscoachman,WIN,LAY
 ChaseToHurdles,Thedeviluno,WIN,LAY
 ChaseToHurdles,Theformismighty,WIN,LAY
 ChaseToHurdles,Thegraveyardbookie,WIN,LAY
@@ -3108,6 +3122,7 @@ ChaseToHurdles,Two To Tango,WIN,LAY
 ChaseToHurdles,Twoshotsoftequila,WIN,LAY
 ChaseToHurdles,Twp Stori,WIN,LAY
 ChaseToHurdles,Typical Thomas,WIN,LAY
+ChaseToHurdles,U Asking Me,WIN,LAY
 ChaseToHurdles,U Cant Be Serious,WIN,LAY
 ChaseToHurdles,Ubatuba,WIN,LAY
 ChaseToHurdles,Uhavemeinstitches,WIN,LAY
@@ -3184,7 +3199,6 @@ ChaseToHurdles,Walkinthewoods,WIN,LAY
 ChaseToHurdles,Walks In June,WIN,LAY
 ChaseToHurdles,Walks The Talk,WIN,LAY
 ChaseToHurdles,Wandering Ego,WIN,LAY
-ChaseToHurdles,Wannabe,WIN,LAY
 ChaseToHurdles,Warriors Destiny,WIN,LAY
 ChaseToHurdles,Warriors Wood,WIN,LAY
 ChaseToHurdles,Wasdell Dundalk,WIN,LAY
@@ -3267,6 +3281,7 @@ ChaseToHurdles,Wings Of Arion,WIN,LAY
 ChaseToHurdles,Wings On Wheels,WIN,LAY
 ChaseToHurdles,Winning Paddy,WIN,LAY
 ChaseToHurdles,Withabitofluk,WIN,LAY
+ChaseToHurdles,Wolf Moon,WIN,LAY
 ChaseToHurdles,Wolfburg,WIN,LAY
 ChaseToHurdles,Wonder Of The Seas,WIN,LAY
 ChaseToHurdles,Wonderwall,WIN,LAY
@@ -3290,6 +3305,7 @@ ChaseToHurdles,Wyoming Baby,WIN,LAY
 ChaseToHurdles,Xcitations,WIN,LAY
 ChaseToHurdles,Yapper Hill,WIN,LAY
 ChaseToHurdles,Yeah Man,WIN,LAY
+ChaseToHurdles,Yealand,WIN,LAY
 ChaseToHurdles,Yellow Car,WIN,LAY
 ChaseToHurdles,Yes And Yes,WIN,LAY
 ChaseToHurdles,Yes Day,WIN,LAY
